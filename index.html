@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mathru Yoga Mandira</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<div class="nav">
+<h2>Mathru Yoga Mandira</h2>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#classes">Classes</a>
+<a href="#achievements">Achievements</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+<h1>Mathru Yoga Mandira</h1>
+<p>Strength • Flexibility • Inner Peace</p>
+
+<div class="hero-buttons">
+<button onclick="joinWhatsApp()">Join via WhatsApp</button>
+<button onclick="openForm()">Register Now</button>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section about">
+<div class="about-grid">
+
+<div>
+<h2>Founder - Bharath R O</h2>
+<p class="highlight">
+Professional Yoga Instructor & National Level Yogasana Competitor.
+</p>
+
+<div class="info-card">
+<h3>Our Vision</h3>
+<p>To create world-class yoga athletes and promote holistic wellness.</p>
+</div>
+
+<div class="info-card">
+<h3>Our Commitment</h3>
+<ul>
+<li>Structured Training</li>
+<li>Mental Conditioning</li>
+<li>Performance Enhancement</li>
+<li>Talent Development</li>
+<li>Yoga for Life</li>
+</ul>
+</div>
+
+</div>
+
+<div class="logo-box">
+<img src="logo.png">
+</div>
+
+</div>
+</section>
+
+<!-- CLASSES -->
+<section id="classes" class="section">
+<h2 class="center">Our Classes</h2>
+
+<div class="card-grid">
+<div class="card">General Yoga</div>
+<div class="card">Weight Loss Yoga</div>
+<div class="card">Advanced Yoga</div>
+<div class="card">Therapeutic Yoga</div>
+</div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements" class="section stats">
+<div class="stat">
+<h3>10+</h3>
+<p>Years Experience</p>
+</div>
+
+<div class="stat">
+<h3>500+</h3>
+<p>Students Trained</p>
+</div>
+
+<div class="stat">
+<h3>20+</h3>
+<p>Gold Medals</p>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="section">
+<h2 class="center">Gallery</h2>
+
+<div class="gallery">
+<img src="images/yoga1.jpg">
+<img src="images/yoga2.jpg">
+<img src="images/yoga3.jpg">
+<img src="images/yoga4.jpg">
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact">
+<h2>Contact Us</h2>
+<p>📍 Rajarajeshwari Nagara, Bangalore</p>
+<p>📞 +91 9999168695</p>
+<p>📧 mathruyogamandira@gmail.com</p>
+</section>
+
+<!-- REGISTRATION FORM -->
+<div id="registrationForm" class="form-modal">
+
+<div class="form-box">
+
+<span class="close" onclick="closeForm()">✖</span>
+
+<h2>Yoga Registration Form</h2>
+
+<form>
+
+<input type="text" placeholder="Full Name" required>
+<input type="tel" placeholder="Phone Number" required>
+<input type="email" placeholder="Email Address">
+
+<select required>
+<option value="">Select Course</option>
+<option>General Yoga</option>
+<option>Weight Loss Yoga</option>
+<option>Advanced Yoga</option>
+<option>Therapeutic Yoga</option>
+</select>
+
+<label>Payment Method</label>
+
+<select id="paymentMethod" required onchange="showPaymentDetails()">
+<option value="">Select Payment Method</option>
+<option value="upi">UPI Payment</option>
+<option value="bank">Bank Transfer</option>
+
+</select>
+
+<div class="fixed-amount">
+Registration Fee: <strong>₹1000</strong>
+</div>
+
+<div id="upiDetails" class="payment-box" style="display:none;">
+<h4>UPI Payment Details</h4>
+<p>UPI ID: 7022508846@kotak811</p>
+<p>Name: Bharath R O</p>
+<div class="qr-box">
+<img src="C:\Users\Admin\Desktop\MYM website\UPI QR code.jpeg" alt="UPI QR Code">
+</div>
+
+<p class="scan-text">Scan & Pay ₹1000 Registration Fee</p>
+
+
+<div id="bankDetails" class="payment-box" style="display:none;">
+<h4>Bank Transfer Details</h4>
+<p>Account Name: Bharath R O</p>
+<p>Bank Name:Kotak Mahindra bank</p>
+<p>Account Number:6551457065</p>
+<p>IFSC Code: : KKBK0008053</p>
+<p>Branch:RV COLLEGE OF ENGINEERING</p>
+</div>
+
+<textarea placeholder="Health Issues / Notes"></textarea>
+
+<button type="submit">Submit Registration</button>
+
+</form>
+
+</div>
+</div>
+
+<footer>
+<p>© 2026 Mathru Yoga Mandira</p>
+</footer>
+
+<div class="whatsapp" onclick="joinWhatsApp()">💬</div>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>

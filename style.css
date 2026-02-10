@@ -1,0 +1,301 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#d7e4e2;
+color:#333;
+}
+
+/* HEADER */
+header{
+position:fixed;
+top:0;
+width:100%;
+background:#3f7a73;
+padding:18px 40px;
+z-index:1000;
+}
+
+.nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+}
+
+nav a{
+color:white;
+margin-left:25px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#cfe9e5;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:#bcd2cf;
+padding-top:60px;
+}
+
+.hero h1{
+font-size:60px;
+color:#355f5a;
+}
+
+.hero-buttons button{
+margin:10px;
+padding:15px 30px;
+background:#3f7a73;
+border:none;
+cursor:pointer;
+border-radius:6px;
+color:white;
+font-weight:bold;
+}
+
+.hero-buttons button:hover{
+background:#355f5a;
+}
+
+/* SECTIONS */
+.section{
+padding:120px 60px;
+max-width:1100px;
+margin:auto;
+}
+
+.center{
+text-align:center;
+}
+
+/* ABOUT */
+.about-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.logo-box img{
+width:100%;
+max-width:350px;
+}
+
+.info-card{
+background:#efefef;
+padding:25px;
+border-radius:12px;
+margin-top:20px;
+box-shadow:0px 3px 12px rgba(0,0,0,0.1);
+}
+
+/* CARDS */
+.card-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.card{
+background:#efefef;
+padding:40px;
+text-align:center;
+border-radius:12px;
+transition:0.3s;
+box-shadow:0px 3px 12px rgba(0,0,0,0.1);
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.fee{
+margin-top:20px;
+color:#3f7a73;
+font-weight:bold;
+}
+
+/* STATS */
+.stats{
+display:flex;
+justify-content:space-around;
+text-align:center;
+background:#bcd2cf;
+padding:40px;
+border-radius:12px;
+}
+
+.stat h3{
+color:#355f5a;
+font-size:40px;
+}
+
+/* GALLERY */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+/* CONTACT */
+.contact{
+text-align:center;
+}
+
+/* FOOTER */
+footer{
+background:#355f5a;
+text-align:center;
+padding:25px;
+color:white;
+}
+
+/* WHATSAPP */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25d366;
+padding:15px;
+border-radius:50%;
+cursor:pointer;
+font-size:20px;
+color:white;
+}
+
+/* FORM MODAL */
+.form-modal{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+display:none;
+justify-content:center;
+align-items:center;
+z-index:2000;
+}
+
+.form-box{
+background:white;
+padding:30px;
+border-radius:12px;
+width:90%;
+max-width:450px;
+color:#333;
+position:relative;
+}
+
+.form-box h2{
+text-align:center;
+margin-bottom:20px;
+color:#3f7a73;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea{
+width:100%;
+padding:12px;
+margin-bottom:12px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+.form-box button{
+width:100%;
+padding:14px;
+background:#3f7a73;
+border:none;
+color:white;
+font-weight:bold;
+border-radius:6px;
+cursor:pointer;
+}
+
+.close{
+position:absolute;
+right:15px;
+top:10px;
+cursor:pointer;
+font-size:20px;
+}
+
+/* PAYMENT BOX */
+.payment-box{
+background:#f2f7f6;
+padding:15px;
+border-radius:8px;
+margin-top:15px;
+}
+
+.fixed-amount{
+background:#e0efec;
+padding:12px;
+border-radius:6px;
+margin-top:10px;
+text-align:center;
+font-weight:bold;
+color:#3f7a73;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+
+.about-grid{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.section{
+padding:100px 30px;
+}
+
+}
+.qr-box{
+width:500px;
+height:500px;
+margin:15px auto;
+overflow:hidden;
+border-radius:12px;
+box-shadow:0px 4px 12px rgba(0,0,0,0.15);
+}
+.qr-box{
+width:100%;
+max-width:260px;
+margin:20px auto;
+text-align:center;
+}
+
+.qr-box img{
+width:100%;
+height:auto;
+border-radius:10px;
+box-shadow:0px 4px 12px rgba(0,0,0,0.15);
+display:block;
+}
